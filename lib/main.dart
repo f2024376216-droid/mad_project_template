@@ -14,11 +14,7 @@ class SemesterProjectApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.blue),
       ),
-      home: const Scaffold(
-        body: Center(
-          child: Text('Semester Project Starter'),
-        ),
-      ),
+      home: const Scaffold(body: Center(child: Text('changes'))),
     );
   }
 }
